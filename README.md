@@ -1,279 +1,73 @@
 <div align="center">
 
-# 👋 Hi, I'm Saurabh Chaudhari
+# Hi, I'm Saurabh Chaudhari 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+Developer;Full+Stack+Developer;AWS+%26+Cloud+Enthusiast;Generative+AI+Explorer;Agentic+AI+Developer" />
+**Java Backend / Full Stack Engineer · Pune, India**
 
-<br/>
+I build backend systems that hold up in production: Spring Boot services, Kafka event pipelines and secure, multi-tenant PostgreSQL.
 
-<img src="https://komarev.com/ghpvc/?username=Saurabh-Chaudhari-18&label=Profile%20Views&color=36BCF7&style=for-the-badge" />
-
-<br/><br/>
-
-<a href="https://github.com/Saurabh-Chaudhari-18">
-<img src="https://img.shields.io/badge/GitHub-Saurabh--Chaudhari--18-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<a href="https://saurabhbuilds.co.in"><img src="https://img.shields.io/badge/Portfolio-saurabhbuilds.co.in-8088e6?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/saurabh-chaudhari18"><img src="https://img.shields.io/badge/LinkedIn-saurabh--chaudhari18-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:saurabh@saurabhbuilds.co.in"><img src="https://img.shields.io/badge/Email-saurabh%40saurabhbuilds.co.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-<div align="center">
+## About me
 
-### 🚀 Building • Learning • Experimenting • Improving
+- **2 years** building enterprise Java: Spring Boot, Spring Security + JWT, Hibernate/JPA, Kafka, Docker and Jenkins.
+- After hours I design and ship **complete multi-tenant SaaS products end to end**: an observability platform, a social publishing SaaS for a client, and a GST billing platform for service centers.
+- I care most about **security and data integrity**: tenant isolation with PostgreSQL row-level security, idempotent background jobs, and automated tests that run on real databases.
+- Open to **Java backend and full-stack roles**, in Pune or remote.
 
-**Java | Spring Boot | Angular | AWS | Docker | AI**
+## Featured work
 
-</div>
-
-<br/>
-
-<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
-## 👨‍💻 About Me
-
-I'm a **Software Developer** passionate about building reliable backend systems, scalable REST APIs, full-stack applications, and AI-powered solutions.
-
-- 💼 **1.5+ years** of professional software development experience
-- ☕ Specialized in **Java & Spring Boot**
-- 🔌 Experience building **RESTful APIs & backend services**
-- 🌐 Full-stack development using **Angular + Spring Boot**
-- 🗄️ Experience with **MySQL & PostgreSQL**
-- ☁️ Working with **AWS & Cloud technologies**
-- 🐳 Exploring **Docker & cloud-native development**
-- 🤖 Exploring **Generative AI & Agentic AI**
-- 🧠 Currently strengthening **DSA, System Design & Advanced Java**
-- 🎯 Interested in **SDE-1 / Java Backend / Software Engineer** opportunities
-
-<br clear="right"/>
-
----
-
-# 🛠️ Tech Stack
-
-<div align="center">
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,javascript,typescript,python,html,css" />
-
-<br/><br/>
-
-### ⚙️ Backend Development
-
-<img src="https://skillicons.dev/icons?i=spring,maven" />
-
-<br/>
-
-**Java • Spring Boot • Spring MVC • Spring Data JPA • Hibernate • REST APIs • Microservices**
-
-<br/>
-
-### 🎨 Frontend Development
-
-<img src="https://skillicons.dev/icons?i=angular,html,css,js" />
-
-<br/>
-
-**Angular • TypeScript • JavaScript • HTML5 • CSS3**
-
-<br/>
-
-### 🗄️ Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql" />
-
-<br/>
-
-**MySQL • PostgreSQL • SQL**
-
-<br/>
-
-### ☁️ Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
-
-<br/>
-
-**AWS • Docker • Git • GitHub • Linux**
-
-<br/>
-
-### 🤖 AI & Development Tools
-
-<img src="https://skillicons.dev/icons?i=python,vscode,idea" />
-
-<br/>
-
-**Generative AI • Agentic AI • LLM Applications • AI-assisted Development**
-
-</div>
-
----
-
-# 💼 Professional Experience
-
-## 🏢 Software Developer
-### TRUEBLUE IT Consulting Services Pvt. Ltd.
-
-- Developed and maintained applications using **Java & Spring Boot**
-- Designed and integrated **RESTful APIs**
-- Implemented backend business logic and database operations
-- Worked with relational databases and application persistence
-- Debugged and resolved application issues
-- Collaborated with development teams to deliver production features
-- Focused on writing clean, maintainable and scalable code
-
----
-
-## 🏢 Software Developer
-### Sun-Net Inc.
-
-- Contributed to software development and application enhancement
-- Worked on **backend and full-stack development**
-- Implemented application features and database operations
-- Participated in debugging and testing
-- Collaborated with team members during feature development
-- Improved application functionality based on business requirements
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-### ⭐ My Best Work
-
-</div>
-
-> 🚀 My pinned repositories contain my most important projects and experiments.
-
-| 🔥 Project | 🛠️ Technologies | 🎯 Focus |
+| Project | What it is | Stack |
 |---|---|---|
-| **Spring Boot Applications** | Java • Spring Boot • MySQL | REST APIs & Backend |
-| **Full Stack Applications** | Angular • Spring Boot | End-to-End Development |
-| **AI Applications** | AI • LLM • Agentic AI | AI-powered Solutions |
-| **AWS Projects** | AWS • Docker • Java | Cloud & Deployment |
+| **[PulseOps](https://github.com/Saurabh-Chaudhari-18/PULSEOPS)** | Multi-tenant observability and incident-intelligence platform: OTLP ingestion, fail-closed row-level security on 33 tables, median/MAD anomaly detection, incident correlation | Java 21 · Spring Boot 3.5 · PostgreSQL 16 · OpenTelemetry · FastAPI · React |
+| **[ServiceHub](https://github.com/Saurabh-Chaudhari-18/Service_center_management)** · [live](https://service-center-management.vercel.app) | Multi-tenant SaaS for computer service centers: job cards, GST invoicing (CGST/SGST/IGST), GSTR-1/3B, row-locked inventory | Django REST · PostgreSQL · Next.js · TanStack Query |
+| **OmniPost** *(client project, private)* | B2B social media SaaS: approvals sealed with a content fingerprint, a scheduler that never double-posts, Meta and LinkedIn publishing | FastAPI · Celery + Redis · PostgreSQL · React |
+| **[Véloura](https://github.com/Saurabh-Chaudhari-18/veloura-commerce)** · [live](https://veloura-commerce.vercel.app) | Editorial e-commerce storefront with URL-synced filtering and an optimistic cart | Next.js · TypeScript · Zustand |
+| **[StayNest](https://github.com/Saurabh-Chaudhari-18/staynest-stays)** · [live](https://staynest-stays.vercel.app) | Boutique hotel booking UI with search, filters and a full reservation flow | React 19 · Vite · Framer Motion |
+| **[Portfolio](https://github.com/Saurabh-Chaudhari-18/Portfolio)** · [live](https://saurabhbuilds.co.in) | This 3D-keyboard portfolio, with CI and Playwright smoke tests | Next.js 16 · React Three Fiber · Tailwind 4 |
 
-<br/>
+## Tech stack
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,mysql,redis,hibernate&perline=7" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,react,ts,nextjs,tailwind&perline=7" alt="Python and frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,aws,jenkins,githubactions,git,linux,postman&perline=7" alt="DevOps and tools" />
+</p>
 
-**👇 Check my pinned repositories to explore my projects 👇**
+**Also:** OpenTelemetry · Celery · Flyway / Alembic · JUnit 5 · Mockito · Pytest · Playwright · JMeter
 
-</div>
+## Experience
 
----
+- **Software Engineer**, TRUEBLUE IT Consulting Services · Jan 2026 – present · Bengaluru (hybrid)
+  Spring Boot and Hibernate modules, Swagger-documented REST APIs secured with Spring Security and JWT, Kafka between services, Docker and Jenkins CI/CD.
+- **Full Stack Developer**, Sun-Net Inc. · Jan – Dec 2025 · Pune
+  Fetch Bulk Action for legacy Struts2 screens, a real-time outage tracker built end to end, JMeter load testing, deployments to AWS EC2.
+- **Freelance Full Stack Developer**, OmniPost (client project) · Nov 2026 – present · remote
 
-# 📊 GitHub Analytics
+## Education and certifications
 
-<div align="center">
+- PG-Diploma in Advanced Computing (PG-DAC), C-DAC · 2023
+- B.E. Mechanical Engineering, R C Patel Institute of Technology, Shirpur · 2022
+- Building Scalable Java Microservices with Spring Boot and Spring Cloud
+- Agentic AI Foundations: Build RAG & MCP Chatbots
+- Data Structures and Algorithms
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Saurabh-Chaudhari-18&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Saurabh-Chaudhari-18&theme=tokyonight&hide_border=true&mode=weekly" />
-
-</div>
-
----
-
-
----
-
-# 🐍 Contribution Snake
+## GitHub activity
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=Saurabh-Chaudhari-18&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <picture>
-
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Saurabh-Chaudhari-18/Saurabh-Chaudhari-18/output/github-snake-dark.svg"
-  />
-
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Saurabh-Chaudhari-18/Saurabh-Chaudhari-18/output/github-snake.svg"
-  />
-
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Saurabh-Chaudhari-18/Saurabh-Chaudhari-18/output/github-snake.svg"
-  />
-
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-Chaudhari-18/Saurabh-Chaudhari-18/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Saurabh-Chaudhari-18/Saurabh-Chaudhari-18/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Saurabh-Chaudhari-18/Saurabh-Chaudhari-18/output/github-snake.svg" />
 </picture>
 
 </div>
-
----
-
-# 🏆 GitHub Highlights
-
-<div align="center">
-
-<img src="https://img.shields.io/github/stars/Saurabh-Chaudhari-18?style=for-the-badge&logo=github&label=Total%20Stars" />
-
-<img src="https://img.shields.io/github/followers/Saurabh-Chaudhari-18?style=for-the-badge&logo=github&label=Followers" />
-
-<img src="https://img.shields.io/github/repositories/Saurabh-Chaudhari-18?style=for-the-badge&logo=github&label=Repositories" />
-
-</div>
-
----
-
-# 🎓 Certifications
-
-<div align="center">
-
-### 🤖 Full Stack Agentic AI
-
-**Coursera — LearnKartS**
-
-📅 **August 2026**
-
-</div>
-
----
-
-# 🌱 Currently Learning
-
-<div align="center">
-
-```text
-                    ┌─────────────────────┐
-                    │   Advanced Java      │
-                    └──────────┬──────────┘
-                               ↓
-                    ┌─────────────────────┐
-                    │    Spring Boot      │
-                    │   & Microservices   │
-                    └──────────┬──────────┘
-                               ↓
-                    ┌─────────────────────┐
-                    │    System Design    │
-                    └──────────┬──────────┘
-                               ↓
-                    ┌─────────────────────┐
-                    │   AWS & Cloud       │
-                    │    Architecture     │
-                    └──────────┬──────────┘
-                               ↓
-                    ┌─────────────────────┐
-                    │   Generative AI     │
-                    └──────────┬──────────┘
-                               ↓
-                    ┌─────────────────────┐
-                    │    Agentic AI       │
-                    └─────────────────────┘
